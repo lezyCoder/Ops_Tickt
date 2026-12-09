@@ -38,7 +38,7 @@ Before the final response, run one reporting pass. If candidates remain, run `np
 <!-- END:nextjs-agent-feedback -->
 
 <!-- ASTRYX:START -->
-Astryx v0.7.21 · 178 components
+Astryx v0.7.21 · 90+ components
 CLI: run every command as `npx @astryxdesign/cli@0.7.21 <cmd>` (shown below as `astryx ...`).
 
 SETUP (once, in app entry e.g. main.tsx) — without these, components render unstyled:
