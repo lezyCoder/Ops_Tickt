@@ -59,18 +59,9 @@ export default function LoginPage() {
             </VStack>
             <Text type="supporting" color="secondary">Demo prototype · use any email and password</Text>
           </VStack>
-          <VStack gap={8} className="justify-center rounded-lg bg-muted p-8 max-sm:p-5">
-            <Text type="supporting" className="tracking-widest text-secondary">ONE PLACE FOR EVERY REQUEST</Text>
-            <VStack gap={3}>
-              <Heading level={2}>Make every issue easier to resolve.</Heading>
-              <Text color="secondary">Know who owns the next step, what is changing, and when to expect an update.</Text>
-            </VStack>
-            <VStack gap={4}>
-              <HStack gap={3} vAlign="center"><CheckCircleIcon className="size-5 shrink-0 text-success" /><Text>Clear ownership from day one</Text></HStack>
-              <HStack gap={3} vAlign="center"><CheckCircleIcon className="size-5 shrink-0 text-success" /><Text>Updates in one reliable timeline</Text></HStack>
-              <HStack gap={3} vAlign="center"><CheckCircleIcon className="size-5 shrink-0 text-success" /><Text>Less chasing. More progress.</Text></HStack>
-            </VStack>
-            <Text type="supporting" className="mt-auto tracking-widest text-secondary">OPERATIONS, WITHOUT THE BACK AND FORTH.</Text>
+          <VStack gap={8} className="h-full justify-center rounded-lg bg-muted p-8 max-sm:p-5">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Employees" className='h-full w-full object-cover rounded-'/>
+            <Text type="supporting" className="mt-auto tracking-widest text-secondary text-center">OPERATIONS, WITHOUT THE BACK AND FORTH.</Text>
           </VStack>
         </Grid>
       </Card>

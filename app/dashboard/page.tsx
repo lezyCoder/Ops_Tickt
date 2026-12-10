@@ -55,7 +55,7 @@ export default function DashboardPage() {
         <Text type="supporting" color="secondary" className="px-2 tracking-widest max-md:hidden">WORKSPACE</Text>
         <nav aria-label="Main navigation" className="flex flex-col gap-1 max-md:flex-row max-md:overflow-x-auto">
           {navItems.map(({ label, icon: Icon, active, count }) => (
-              <button key={label} className={`flex min-h-10 items-center gap-3 rounded-lg px-3 text-left text-sm ${active ? 'bg-muted font-semibold text-primary' : 'text-secondary hover:bg-muted'} max-md:whitespace-nowrap`} type="button">
+            <button key={label} className={`flex min-h-10 items-center gap-3 rounded-lg px-3 text-left text-sm ${active ? 'bg-muted font-semibold text-primary' : 'text-secondary hover:bg-muted'} max-md:whitespace-nowrap`} type="button">
               <Icon className="size-5 shrink-0" /><strong className="font-medium">{label}</strong>{count && <small className="rounded-full bg-muted px-2 py-0.5 text-xs">{count}</small>}
             </button>
           ))}
@@ -85,7 +85,7 @@ export default function DashboardPage() {
         <VStack gap={6} className="mx-auto max-w-screen-2xl p-8 max-sm:p-4">
           <HStack hAlign="between" vAlign="center" className="max-md:flex-col max-md:items-start max-md:gap-4">
             <VStack gap={1}><Text type="supporting" color="secondary">MONDAY, OCTOBER 21, 2024</Text><Heading level={1}>Good morning, {firstName} <strong className="text-accent">✦</strong></Heading><Text color="secondary">Here&apos;s what&apos;s happening across your operations today.</Text></VStack>
-            <Button label="Create ticket" icon={<PlusIcon className="size-5" />} onClick={() => {}} />
+            <Button label="Create ticket" icon={<PlusIcon className="size-5" />} href="/employee/new" />
           </HStack>
 
           <Grid columns={{ minWidth: 220, repeat: 'fit' }} gap={4}>

@@ -44,7 +44,9 @@ export default function NewEmployeeTicketPage() {
     <main className="min-h-screen bg-body text-primary">
       <header className="border-b border-border bg-surface"><HStack hAlign="between" vAlign="center" className="mx-auto max-w-6xl px-6 py-4 max-sm:px-4"><Link href="/employee" className="flex items-center gap-2 text-sm text-secondary"><ArrowLeftIcon className="size-4" /> Back to your workspace</Link><Text type="supporting" color="secondary">NEW REQUEST</Text></HStack></header>
       <VStack gap={6} className="mx-auto max-w-3xl px-6 py-10 max-sm:px-4 max-sm:py-6">
-        <VStack gap={2}><Text type="supporting" color="secondary">TELL US WHAT YOU NEED</Text><Heading level={1}>Create a ticket</Heading><Text color="secondary">Share a few details so the right team can pick this up and help.</Text></VStack>
+        <VStack gap={2}><Text type="supporting" color="secondary">TELL US WHAT YOU NEED</Text>
+          <Heading level={1}>Create a ticket</Heading><Text color="secondary">Share a few details so the right team can pick this up and help.</Text>
+        </VStack>
         <Card>
           <VStack gap={5}>
             <TextInput label="What do you need help with?" placeholder="For example, I can’t connect to the office Wi-Fi" value={title} onChange={setTitle} isRequired />
